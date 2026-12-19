@@ -42,3 +42,16 @@ C / STM32 HAL / ADC+DMA / I2C / SPI / UART / FreeRTOS
 - `notes/` — 调试笔记
 
 > 课程设计项目 | 2026.12
+
+## 固件源码
+
+Keil 工程位于本机 `D:\虚拟c盘\串口发送`（正点原子 HAL 工程框架，工程文件 `Projects/MDK-ARM/atk_f103.uvprojx`）。
+本仓库中的源码是同步副本：
+
+| 仓库路径 | Keil 工程路径 | 说明 |
+|---|---|---|
+| `01_app/main.c` | `Users/main.c` | 主程序 |
+| `02_bsp/adc_dma.c` | `Users/adc_dma.c` | ADC1 四通道 + DMA 驱动 |
+| `02_bsp/adc_dma.h` | `Users/adc_dma.h` | 头文件 |
+
+> 修改后需手动同步两处（或后续把整个 Keil 工程移入仓库）。
